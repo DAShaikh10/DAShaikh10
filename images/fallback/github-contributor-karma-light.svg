@@ -11,7 +11,7 @@
     xmlns:xlink="http://www.w3.org/1999/xlink">
 
     <title id="titleId">DAShaikh10's GitHub Contributor Karma</title>
-    <desc id="descId">Contributor karma card. Rank Top Contributor. You're one of the top contributors!. Progress 0.9 percent. Score 4056.</desc>
+    <desc id="descId">Contributor karma card. Rank Top Contributor. You're one of the top contributors!. Progress 1.2 percent. Score 4074.</desc>
     
 
     <style>
@@ -24,8 +24,8 @@
       .score { fill:#434d58;font:700 12px Ubuntu,Sans-Serif;text-anchor:middle; }
       .split { stroke:#e4e2e2;stroke-width:1; }
 
-      @keyframes fillRing { to { stroke-dashoffset:261.519 } }
-      @media (prefers-reduced-motion: reduce) {.bar{animation:none;stroke-dashoffset:261.519 } }
+      @keyframes fillRing { to { stroke-dashoffset:260.727 } }
+      @media (prefers-reduced-motion: reduce) {.bar{animation:none;stroke-dashoffset:260.727 } }
     </style>
 
     <rect
